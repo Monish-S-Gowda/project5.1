@@ -3,7 +3,6 @@ import requests
 import os
 from dotenv import load_dotenv
 
-# password cB4*Mvq6.H*$A?#
 
 load_dotenv()
 
