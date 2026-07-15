@@ -1,8 +1,0 @@
-a website which extract ideas from shark tank episodes and convet them int mini-projects , small startup ideas , hackathon ideas .
-help people modify the idea by giving them a prompt to gpt , claude , ets to their needs (specilised prompts for further idea , similar idea 
- a mvp idea , etc prompts)
-build prompts to give a complete build guidance and costimize the process
-
---extras--
-get people to curate those ideas into playlist to build.
-submit their project github link on the platform , below the idea as comment section 
